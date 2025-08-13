@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERN Stack Development | DeviX Solution</title>
+    <meta name="description" content="Master MERN Stack Development with DeviX Solution's expert-led courses covering MongoDB, Express.js, React, and Node.js. Learn from industry leader Ramgopal Prajapati and launch your web development career.">
+    <meta name="keywords" content="MERN Stack Course, Full Stack Development, MongoDB, Express.js, React, Node.js, Web Development, JavaScript, DeviX Solution, Ramgopal Prajapati">
+    <meta name="author" content="DeviX Solution - Founder: Ramgopal Prajapati">
+    <meta property="og:title" content="MERN Stack Development Certification | DeviX Solution">
+    <meta property="og:description" content="Master MongoDB, Express.js, React, and Node.js with DeviX Solution. Learn from founder Ramgopal Prajapati through industry-focused MERN Stack courses.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com/mern-stack">
+    <meta property="og:image" content="https://yourwebsite.com/images/mern-banner.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MERN Stack Development Certification | DeviX Solution">
+    <meta name="twitter:description" content="Master MongoDB, Express.js, React, and Node.js with DeviX Solution by Ramgopal Prajapati.">
+    <meta name="twitter:image" content="https://yourwebsite.com/images/mern-banner.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Global Styles */
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2ecc71;
+            --accent-color: #e74c3c;
+            --dark-color: #2c3e50;
+            --light-color: #ecf0f1;
+            --gradient-start: #1597ac;
+            --gradient-end: #cc812e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .logo img {
+            height: 105px;
+            width: auto;
+            border-radius: 53px;
+        }
+
+        .brand h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .brand p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        /* Course Detail Page */
+        .course-detail {
+            max-width: 1200px;
+            margin: 3rem auto;
+            padding: 0 2rem;
+        }
+
+        .course-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 3rem;
+            gap: 2rem;
+        }
+
+        .course-icon-large {
+            width: 120px;
+            height: 120px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: white;
+            background: linear-gradient(45deg, var(--gradient-start), var(--gradient-end));
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .course-title h2 {
+            font-size: 2rem;
+            color: var(--dark-color);
+            margin-bottom: 1rem;
+        }
+
+        .course-meta {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .course-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #666;
+        }
+
+        .course-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .course-overview, .course-syllabus, .course-jobs {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .course-overview h3, .course-syllabus h3, .course-jobs h3 {
+            font-size: 1.5rem;
+            color: var(--dark-color);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--light-color);
+        }
+
+        .course-highlights ul {
+            list-style-position: inside;
+            margin-left: 1rem;
+        }
+
+        .course-highlights li {
+            margin-bottom: 0.5rem;
+            color: #666;
+        }
+
+        .job-roles {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .job-role {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            color: var(--dark-color);
+        }
+
+        .salary-info {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 5px;
+        }
+
+        .salary-info h4 {
+            margin-bottom: 0.5rem;
+            color: var(--dark-color);
+        }
+
+        .course-cta {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .btn-enroll, .btn-contact {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-enroll {
+            background: linear-gradient(45deg, var(--gradient-start), var(--gradient-end));
+            color: white;
+        }
+
+        .btn-contact {
+            background: white;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-enroll:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-contact:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: var(--dark-color);
+            color: white;
+            padding: 3rem 0 0;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-about h3, .footer-contact h3, .footer-social h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        .footer-about h3::after, .footer-contact h3::after, .footer-social h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--secondary-color);
+        }
+
+        .footer-about p {
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+
+        .footer-contact p {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            opacity: 0.8;
+        }
+
+        .footer-social a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .footer-social a:hover {
+            background: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+        }
+
+        /* MERN-specific styles */
+        .mern-fundamentals { background: linear-gradient(45deg, #3f51b5, #2196f3); }
+        .mern-backend { background: linear-gradient(45deg, #4caf50, #8bc34a); }
+        .mern-frontend { background: linear-gradient(45deg, #ff5722, #ff9800); }
+        .mern-fullstack { background: linear-gradient(45deg, #9c27b0, #673ab7); }
+        .mern-trends { background: linear-gradient(45deg, #607d8b, #795548); }
+        
+        .course-category {
+            margin: 2rem 0;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .category-header {
+            padding: 1rem 2rem;
+            color: white;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+        
+        .category-header h3 {
+            margin-left: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .category-content {
+            background: white;
+            padding: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .category-content.active {
+            padding: 2rem;
+            max-height: 2000px;
+        }
+        
+        .course-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .course-card-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+        }
+        
+        .course-card h4 {
+            color: var(--dark-color);
+            font-size: 1.2rem;
+        }
+        
+        .course-duration {
+            background: #e3f2fd;
+            color: var(--primary-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+        
+        .course-syllabus-list {
+            columns: 2;
+            margin: 1rem 0;
+        }
+        
+        .course-syllabus-list li {
+            margin-bottom: 0.5rem;
+            list-style-type: none;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        .course-syllabus-list li:before {
+            content: "\f00c";
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+        }
+        
+        .job-market {
+            background: #fff8e1;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        
+        .trends-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .trend-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1rem;
+            flex: 1 1 200px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-top: 3px solid var(--primary-color);
+        }
+        
+        .trend-card h5 {
+            color: var(--dark-color);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .trend-card h5 i {
+            margin-right: 0.5rem;
+            color: var(--primary-color);
+        }
+        
+        @media (max-width: 768px) {
+            .course-syllabus-list {
+                columns: 1;
+            }
+            
+            .trend-card {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="../img/s.png" alt="devix Logo">
+            </div>
+            <div class="brand">
+                <h1>DeviX Solution</h1>
+                <p>Empowering Futures Through Technology</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- MERN Stack Courses Detail Section -->
+    <section class="course-detail">
+        <div class="course-header">
+            <div class="course-icon-large mern-fullstack">
+                <i class="fab fa-js"></i>
+            </div>
+            <div class="course-title">
+                <h2>MERN Stack Development Courses</h2>
+                <div class="course-meta">
+                    <span><i class="fas fa-certificate"></i> 4 Certification Programs</span>
+                    <span><i class="fas fa-briefcase"></i> 800+ Placements</span>
+                    <span><i class="fas fa-chart-line"></i> #1 in Full Stack Training</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-content">
+            <!-- MERN Fundamentals Category -->
+            <div class="course-category">
+                <div class="category-header mern-fundamentals" onclick="toggleCategory('fundamentals')">
+                    <i class="fas fa-code fa-2x"></i>
+                    <h3>JavaScript & MERN Fundamentals</h3>
+                </div>
+                <div class="category-content" id="fundamentals-category">
+                    <div class="course-card">
+                        <div class="course-card-header">
+                            <h4>JavaScript Mastery</h4>
+                            <span class="course-duration"><i class="fas fa-clock"></i> 6 Weeks</span>
+                        </div>
+                        <p>Master modern JavaScript (ES6+) including concepts like closures, promises, async/await, and functional programming.</p>
+                        
+                        <h5>Syllabus Highlights:</h5>
+                        <ul class="course-syllabus-list">
+                            <li>ES6+ Features (Arrow functions, Destructuring)</li>
+                            <li>Asynchronous JavaScript (Promises, Async/Await)</li>
+                            <li>Functional Programming Concepts</li>
+                            <li>DOM Manipulation</li>
+                            <li>Error Handling</li>
+                            <li>Modules and Bundlers (Webpack)</li>
+                        </ul>
+                        
+                        <div class="job-market">
+                            <h5><i class="fas fa-briefcase"></i> Job Roles After Completion:</h5>
+                            <p>JavaScript Developer, Frontend Developer Trainee, UI Developer</p>
+                            
+                            <h5><i class="fas fa-rupee-sign"></i> Salary Range:</h5>
+                            <p>Freshers: ₹3-5 LPA | 2-3 Years Exp: ₹6-10 LPA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- MERN Backend Category -->
+            <div class="course-category">
+                <div class="category-header mern-backend" onclick="toggleCategory('backend')">
+                    <i class="fas fa-server fa-2x"></i>
+                    <h3>Backend with Node.js & Express</h3>
+                </div>
+                <div class="category-content" id="backend-category">
+                    <div class="course-card">
+                        <div class="course-card-header">
+                            <h4>Node.js & Express Development</h4>
+                            <span class="course-duration"><i class="fas fa-clock"></i> 8 Weeks</span>
+                        </div>
+                        <p>Build robust backend services using Node.js and Express framework with MongoDB database integration.</p>
+                        
+                        <h5>Syllabus Highlights:</h5>
+                        <ul class="course-syllabus-list">
+                            <li>Node.js Fundamentals</li>
+                            <li>Express Framework</li>
+                            <li>RESTful API Design</li>
+                            <li>MongoDB & Mongoose ORM</li>
+                            <li>Authentication (JWT, OAuth)</li>
+                            <li>Error Handling & Logging</li>
+                        </ul>
+                        
+                        <div class="job-market">
+                            <h5><i class="fas fa-briefcase"></i> Job Roles After Completion:</h5>
+                            <p>Backend Developer, API Developer, Node.js Developer</p>
+                            
+                            <h5><i class="fas fa-rupee-sign"></i> Salary Range:</h5>
+                            <p>Freshers: ₹4-7 LPA | 3-5 Years Exp: ₹10-18 LPA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- MERN Frontend Category -->
+            <div class="course-category">
+                <div class="category-header mern-frontend" onclick="toggleCategory('frontend')">
+                    <i class="fab fa-react fa-2x"></i>
+                    <h3>Frontend with React.js</h3>
+                </div>
+                <div class="category-content" id="frontend-category">
+                    <div class="course-card">
+                        <div class="course-card-header">
+                            <h4>React.js Development</h4>
+                            <span class="course-duration"><i class="fas fa-clock"></i> 8 Weeks</span>
+                        </div>
+                        <p>Master React.js library for building interactive user interfaces with modern state management techniques.</p>
+                        
+                        <h5>Syllabus Highlights:</h5>
+                        <ul class="course-syllabus-list">
+                            <li>React Fundamentals (Components, Props, State)</li>
+                            <li>Hooks (useState, useEffect, useContext)</li>
+                            <li>React Router</li>
+                            <li>State Management (Context API, Redux)</li>
+                            <li>Styled Components & CSS-in-JS</li>
+                            <li>Performance Optimization</li>
+                        </ul>
+                        
+                        <div class="job-market">
+                            <h5><i class="fas fa-briefcase"></i> Job Roles After Completion:</h5>
+                            <p>React Developer, Frontend Developer, UI Engineer</p>
+                            
+                            <h5><i class="fas fa-rupee-sign"></i> Salary Range:</h5>
+                            <p>Freshers: ₹4-7 LPA | 3-5 Years Exp: ₹10-18 LPA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- MERN Full Stack Category -->
+            <div class="course-category">
+                <div class="category-header mern-fullstack" onclick="toggleCategory('fullstack')">
+                    <i class="fas fa-layer-group fa-2x"></i>
+                    <h3>MERN Full Stack Development</h3>
+                </div>
+                <div class="category-content" id="fullstack-category">
+                    <div class="course-card">
+                        <div class="course-card-header">
+                            <h4>Complete MERN Stack Mastery</h4>
+                            <span class="course-duration"><i class="fas fa-clock"></i> 16 Weeks</span>
+                        </div>
+                        <p>Comprehensive training in full stack development using MongoDB, Express.js, React, and Node.js.</p>
+                        
+                        <h5>Syllabus Highlights:</h5>
+                        <ul class="course-syllabus-list">
+                            <li>Full Stack Application Architecture</li>
+                            <li>Authentication & Authorization</li>
+                            <li>State Management with Redux</li>
+                            <li>File Uploads & Cloud Storage</li>
+                            <li>Real-time Features with Socket.io</li>
+                            <li>Deployment Strategies</li>
+                        </ul>
+                        
+                        <div class="job-market">
+                            <h5><i class="fas fa-briefcase"></i> Job Roles After Completion:</h5>
+                            <p>Full Stack Developer, MERN Developer, Software Engineer</p>
+                            
+                            <h5><i class="fas fa-rupee-sign"></i> Salary Range:</h5>
+                            <p>Freshers: ₹5-9 LPA | 5+ Years Exp: ₹15-30 LPA</p>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card">
+                        <div class="course-card-header">
+                            <h4>MERN Stack with TypeScript</h4>
+                            <span class="course-duration"><i class="fas fa-clock"></i> 4 Weeks</span>
+                        </div>
+                        <p>Build type-safe MERN applications using TypeScript for both frontend and backend development.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- MERN Trends & Future Category -->
+            <div class="course-category">
+                <div class="category-header mern-trends" onclick="toggleCategory('trends')">
+                    <i class="fas fa-chart-line fa-2x"></i>
+                    <h3>MERN Industry Trends & Future</h3>
+                </div>
+                <div class="category-content" id="trends-category">
+                    <h4>Current MERN Technology Trends</h4>
+                    <div class="trends-container">
+                        <div class="trend-card">
+                            <h5><i class="fab fa-react"></i> Next.js & SSR</h5>
+                            <p>Server-side rendering and static site generation with Next.js</p>
+                        </div>
+                        <div class="trend-card">
+                            <h5><i class="fas fa-mobile"></i> React Native</h5>
+                            <p>Cross-platform mobile development with React Native</p>
+                        </div>
+                        <div class="trend-card">
+                            <h5><i class="fas fa-bolt"></i> GraphQL</h5>
+                            <p>Modern API development with GraphQL and Apollo</p>
+                        </div>
+                        <div class="trend-card">
+                            <h5><i class="fas fa-shield-alt"></i> JAMstack</h5>
+                            <p>JavaScript, APIs, and Markup for modern web apps</p>
+                        </div>
+                    </div>
+                    
+                    <h4>Future of MERN Stack</h4>
+                    <div class="course-card">
+                        <ul class="course-syllabus-list">
+                            <li><strong>Serverless Architecture:</strong> MERN with AWS Lambda/Cloud Functions</li>
+                            <li><strong>Micro Frontends:</strong> Scalable frontend architecture</li>
+                            <li><strong>Edge Computing:</strong> Distributed MERN applications</li>
+                            <li><strong>WebAssembly:</strong> High-performance web apps</li>
+                            <li><strong>AI Integration:</strong> ML models in JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-cta">
+            <button class="btn-enroll">Enroll in MERN Program</button>
+            <button class="btn-contact">Talk to MERN Counselor</button>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>About DeviX</h3>
+                <p>Providing cutting-edge tech education with expert faculty and industry-aligned curriculum since 2024.</p>
+                <p>Founded by Ramgopal Prajapati, a tech industry veteran with 2+ years of experience.</p>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Indore (M.P.) India ,City Indore</p>
+                <p><i class="fas fa-phone"></i> +91 9753528324</p>
+                <p><i class="fas fa-envelope"></i> ramgopal.polay2002@gmail.com</p>
+            </div>
+            <div class="footer-social">
+                <h3>Connect With Us</h3>
+                <a href="https://www.instagram.com/iammrengineer/"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/devixtechnology/"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="https://github.com/Ramgopal-Prajapati"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 DeviX Solution. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle category content
+        function toggleCategory(categoryId) {
+            const content = document.getElementById(`${categoryId}-category`);
+            content.classList.toggle('active');
+        }
+        
+        // Initialize first category as open
+        window.onload = function() {
+            document.getElementById('fundamentals-category').classList.add('active');
+        };
+    </script>
+</body>
+</html>
